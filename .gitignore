@@ -1,0 +1,22 @@
+# Terraform local state & sensitive variable files (NEVER commit)
+**/.terraform/
+**/.terraform.lock.hcl
+*.tfvars
+!*.tfvars.example
+*.tfstate
+*.tfstate.*
+tfplan
+crash.log
+
+# Local certificates, private keys & environment files (NEVER commit)
+*.key
+*.pem
+*.crt
+*.p12
+.env
+.env.*
+.laulima-certs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db

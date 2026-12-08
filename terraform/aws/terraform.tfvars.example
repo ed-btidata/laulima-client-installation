@@ -1,0 +1,28 @@
+# Laulima AI — AWS BYOC Terraform Example Variables
+# Copy to terraform.tfvars (gitignored) and replace placeholder values before applying.
+
+# AWS Placement Variables (SPEC.md Section 6)
+aws_region = "us-east-1"
+vpc_id     = "" # Leave empty to auto-create a dedicated private VPC
+# Optional when supplying an existing vpc_id (otherwise auto-discovered from vpc_id):
+# public_subnet_ids  = ["subnet-0123456789abcdef0", "subnet-0123456789abcdef1"]
+# private_subnet_ids = ["subnet-0123456789abcdef2", "subnet-0123456789abcdef3"]
+
+# Unified Core Variables (SPEC.md Section 6)
+brand_name             = "Laulima AI"
+initial_admin_email    = "sf-admin@acme.com"
+bti_container_image    = "registry.btidata.com/laulima-ai/app:v1.0.0"
+bti_registry_username  = "cust_acme"
+bti_registry_password  = "REPLACE_WITH_REVOCABLE_PULL_TOKEN"
+bti_license_server_url = "https://license.btidata.com"
+bti_license_key        = "REPLACE_WITH_OHANA_LICENSE_KEY"
+llm_provider           = "aws_bedrock"
+custom_domain          = ""
+enable_entra_id_sso    = false
+
+# TLS & Scheduled Crons: Required for HTTPS (443) ALB listener, custom_domain, and all 5 EventBridge cron schedules
+acm_certificate_arn = "" # e.g., "arn:aws:acm:us-east-1:123456789012:certificate/00000000-0000-0000-0000-000000000000"
+
+# Optional Multi-Environment & GitHub Configuration
+sf_environment_slugs = ["prod"]
+github_repo_url      = "https://github.com/acme-corp/salesforce-sfdx"

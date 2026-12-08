@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Laulima AI Isolated Production Release Deployer permissions (Integration User C - optional). Strictly isolated to the customer's CI/CD Production Release Runner (ci/sf-prod-release.sh) after Admin approval + SHA-256 artifact checksum. Never accessible to AI agents or the web runtime. Zero business data ViewAllData/ModifyAllData.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Laulima AI - Production Release Deploy</label>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ApiEnabled</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>AuthorApex</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ManageFlow</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ModifyMetadata</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ViewSetup</name>
+    </userPermissions>
+</PermissionSet>

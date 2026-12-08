@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Laulima AI Production Scoped Support Intake permissions (Integration User B - optional). Grants API access and non-elevated Read/Edit on Case (viewAllRecords=false, modifyAllRecords=false) so Private OWD + Criteria-Based Sharing Rules on the customer's chosen Support Record Type(s) strictly isolate visible records. Zero access to Accounts, Contacts, Opportunities, or Leads.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Laulima AI - Production Support Intake</label>
+    <objectPermissions>
+        <allowCreate>false</allowCreate>
+        <allowDelete>false</allowDelete>
+        <allowEdit>true</allowEdit>
+        <allowRead>true</allowRead>
+        <modifyAllRecords>false</modifyAllRecords>
+        <object>Case</object>
+        <viewAllRecords>false</viewAllRecords>
+    </objectPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ApiEnabled</name>
+    </userPermissions>
+</PermissionSet>

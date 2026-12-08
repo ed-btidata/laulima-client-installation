@@ -1,0 +1,24 @@
+# Laulima AI — Azure BYOC Terraform Example Variables
+# Copy to terraform.tfvars (gitignored) and replace placeholder values before applying.
+
+# Azure Placement Variables (SPEC.md Section 6)
+azure_subscription_id = "00000000-0000-0000-0000-000000000000"
+azure_location        = "eastus2"
+resource_group_name   = "rg-laulima-ai-prod"
+
+# Unified Core Variables (SPEC.md Section 6)
+brand_name             = "Laulima AI"
+initial_admin_email    = "sf-admin@acme.com"
+bti_container_image    = "registry.btidata.com/laulima-ai/app:v1.0.0"
+bti_registry_username  = "cust_acme"
+bti_registry_password  = "REPLACE_WITH_REVOCABLE_PULL_TOKEN"
+bti_license_server_url = "https://license.btidata.com"
+bti_license_key        = "REPLACE_WITH_OHANA_LICENSE_KEY"
+llm_provider           = "azure_openai"
+custom_domain          = ""
+enable_entra_id_sso    = false
+
+# Optional Multi-Environment & Azure OpenAI Configuration
+sf_environment_slugs    = ["prod"]
+azure_openai_endpoint   = ""
+azure_openai_deployment = "gpt-4o"

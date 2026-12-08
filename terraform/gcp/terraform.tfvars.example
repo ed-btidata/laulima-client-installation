@@ -1,0 +1,24 @@
+# Laulima AI — GCP BYOC Terraform Example Variables
+# Copy to terraform.tfvars (gitignored) and replace placeholder values before applying.
+
+# GCP Placement Variables (SPEC.md Section 6)
+gcp_project_id = "acme-salesforce-ohana"
+gcp_region     = "us-central1"
+
+# Unified Core Variables (SPEC.md Section 6)
+brand_name             = "Laulima AI"
+initial_admin_email    = "sf-admin@acme.com"
+registry_auth_mode     = "gcp_iam_keyless"
+bti_container_image    = "us-central1-docker.pkg.dev/bti-ai-consulting/laulima-ai/app:v1.0.0"
+bti_registry_username  = ""
+bti_registry_password  = ""
+bti_license_server_url = "https://license.btidata.com"
+bti_license_key        = "REPLACE_WITH_OHANA_LICENSE_KEY"
+llm_provider           = "vertex_ai"
+custom_domain          = ""
+enable_entra_id_sso    = false
+
+# Optional Multi-Environment & GitHub Configuration
+sf_environment_slugs = ["prod"]
+github_repo_owner    = "acme-corp"
+github_repo_name     = "salesforce-sfdx"
